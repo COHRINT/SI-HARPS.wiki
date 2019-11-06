@@ -3,7 +3,7 @@ Welcome to the SI-HARPS wiki!
 Steps to run HARPS:
 1. Start Unreal: Click on the top of the three 120GB disks, click on WindowsNoEditor, right-click on HARPS.exe, click on open-with - Wine...
 
-2. Open Terminal: (Ctrl+Alt+T)
+2. Open Terminal: (Ctrl+Alt+t)
 
 3. Start Roscore: roscore
 
